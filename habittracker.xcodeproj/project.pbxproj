@@ -6,7 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		BB321CE62E828EA800F910FE /* DeveloperPreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB321CE52E828EA800F910FE /* DeveloperPreview.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		BB321CE52E828EA800F910FE /* DeveloperPreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeveloperPreview.swift; sourceTree = "<group>"; };
 		BB3D74B12E815644000D24F3 /* habittracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = habittracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -29,11 +34,20 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		BB321CE42E828E6D00F910FE /* Extension */ = {
+			isa = PBXGroup;
+			children = (
+				BB321CE52E828EA800F910FE /* DeveloperPreview.swift */,
+			);
+			path = Extension;
+			sourceTree = "<group>";
+		};
 		BB3D74A82E815643000D24F3 = {
 			isa = PBXGroup;
 			children = (
 				BB3D74B32E815644000D24F3 /* habittracker */,
 				BB3D74B22E815644000D24F3 /* Products */,
+				BB321CE42E828E6D00F910FE /* Extension */,
 			);
 			sourceTree = "<group>";
 		};
@@ -119,6 +133,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BB321CE62E828EA800F910FE /* DeveloperPreview.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
